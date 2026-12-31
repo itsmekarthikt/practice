@@ -1,0 +1,22 @@
+# Node.js
+node_modules/
+dist/
+.env
+.env.*
+
+# Python
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# Uploaded PDFs
+backend/uploads/
+frontend/uploads/
+
+# Vector database
+chroma_db/
+
+# Editor files
+.vscode/
+.idea/
