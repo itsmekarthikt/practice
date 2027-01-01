@@ -16,7 +16,12 @@ frontend/uploads/
 
 # Vector database
 chroma_db/
+**/chroma_db/
+**/uploads/
 
 # Editor files
 .vscode/
 .idea/
+
+.env
+.env.*
