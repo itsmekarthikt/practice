@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import ChatMessage from "./ChatMessage";
 
-function ChatWindow({ messages }) {
+function ChatWindow({ messages = [] }) {
   const bottomRef = useRef(null);
 
   useEffect(() => {
@@ -23,7 +23,7 @@ function ChatWindow({ messages }) {
             </h2>
 
             <p className="max-w-md text-gray-400">
-              Upload a PDF and start asking questions.
+              Ask questions about your uploaded PDF.
               Your AI-powered document assistant is ready.
             </p>
           </div>

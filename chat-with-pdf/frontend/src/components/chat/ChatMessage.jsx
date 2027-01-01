@@ -1,11 +1,12 @@
 import React from "react";
 
-const ChatMessage = ({ message }) => {
+function ChatMessage({ message }) {
+  // Identify whether the message belongs to the user or AI
   const isUser = message.role === "user";
 
   return (
     <div
-      className={`flex w-full gap-3 ${
+      className={`flex w-full items-start gap-3 ${
         isUser ? "justify-end" : "justify-start"
       }`}
     >
@@ -16,7 +17,7 @@ const ChatMessage = ({ message }) => {
         </div>
       )}
 
-      {/* Message Content */}
+      {/* Message Bubble */}
       <div
         className={`max-w-[75%] rounded-2xl px-5 py-4 shadow-lg ${
           isUser
@@ -24,7 +25,8 @@ const ChatMessage = ({ message }) => {
             : "rounded-bl-md border border-purple-500/20 bg-white/5 text-gray-200"
         }`}
       >
-        <p className="whitespace-pre-wrap leading-relaxed">
+        {/* Message Content */}
+        <p className="whitespace-pre-wrap break-words leading-relaxed">
           {message.content}
         </p>
 
@@ -46,6 +48,6 @@ const ChatMessage = ({ message }) => {
       )}
     </div>
   );
-};
+}
 
 export default ChatMessage;
